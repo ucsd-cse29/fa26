@@ -53,6 +53,9 @@ better!
 <iframe src="https://calendar.google.com/calendar/embed?src=c_643187aaae9e2fe6d679252feac45be32d15d47c921187e452f7817e5b1b8f59%40group.calendar.google.com&ctz=America%2FLos_Angeles" style="border:solid 1px #777" width="800" height="600" frameborder="0" scrolling="no"></iframe>
 
 ## Schedule
+- **Week 10 – OS and Other Fun Things!**
+    - Monday
+      - [Lecture](lec/11-30-os2/29-fa26-los2.pdf)
 - **Week 9 – OS**
     - Monday
       - [Lecture](lec/11-23-os/29-fa26-los.pdf)
