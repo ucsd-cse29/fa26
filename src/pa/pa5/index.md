@@ -25,7 +25,7 @@ Specifically, we will practice the following concepts in C:
 
 ## Getting Started
 
-The starter code for this assignment is hosted on Classroom50: TODO.
+The starter code for this assignment is hosted on [Classroom50](https://classroom50.org/ucsd-cse29-fall2026/cse29-fa26/assignments/pa5-web-server/accept).
 Just like on previous PAs, clone the repository to the ieng6 server. It's best to complete the PA on `ieng6`, because it gives a consistent testing environment for the live server.
 
 - `http-server.c` and `http-server.h` are a library that handles the networking for you. It provides `start_server`, which listens on a port and calls a function you write once for every request. Treat it as a library: don't change it.
