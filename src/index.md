@@ -53,13 +53,19 @@ better!
 <iframe src="https://calendar.google.com/calendar/embed?src=c_643187aaae9e2fe6d679252feac45be32d15d47c921187e452f7817e5b1b8f59%40group.calendar.google.com&ctz=America%2FLos_Angeles" style="border:solid 1px #777" width="800" height="600" frameborder="0" scrolling="no"></iframe>
 
 ## Schedule
+- **Week 10 – OS and Other Fun Things!**
+    - Monday
+      - [Lecture](lec/11-30-os2/29-fa26-los2.pdf)
+      - [Review Questions Answers](lec_rq_answers/20261130-rq-answers.txt)
 - **Week 9 – OS**
     - Monday
       - [Lecture](lec/11-23-os/29-fa26-los.pdf)
       - [Review Questions Answers](lec_rq_answers/20261123-rq-answers.txt)
-
+    - Wednesday
+      - [Discussion](disc/week9/cse29-discussion-week-9.pdf)
+    - Friday
+      - [Thanksgiving Break]
 - **Week 8 – Networking**
-  - **Lecture Materials**
     - Monday
       - [Lecture](lec/11-17-net/29-fa26-lnet.pdf)
       - [Review Questions Answers](lec_rq_answers/20261117-rq-answers.txt)
@@ -71,7 +77,6 @@ better!
       - [Review Questions Answers](lec_rq_answers/20261120-rq-answers.txt)
 
 - **Week 7 – Dynamic Memory Allocation**
-  - **Lecture Materials**
     - Monday
       - Code: [mm.c](lec/11-09-mallocimpl2/mm.c)
       - [Review Questions Answers](lec_rq_answers/20261109-rq-answers.txt)
@@ -81,7 +86,6 @@ better!
       - [Review Questions Answers](lec_rq_answers/20261113-rq-answers.txt)
 
 - **Week 6 – OS Concepts**
-  - **Lecture Materials**
     - Monday
       - [Lecture](lec/11-02-procs/29-fa26-l18.pdf)
       - [Review Questions Answers](lec_rq_answers/20261102-rq-answers.txt)
@@ -91,7 +95,6 @@ better!
       - [Review Questions Answers](lec_rq_answers/20261105-rq-answers.pdf)
 
 - **Week 5 – Structs and Malloc**
-  - **Lecture Materials**
     - Monday
       - [Lecture](lec/10-26-structs/29-fa26-l12.pdf)
       - Code: [structs.c](lec/10-26-structs/structs.c)
@@ -107,7 +110,6 @@ better!
       - [Review Questions Answers](lec_rq_answers/20261030-rq-answers.txt)
 
 - **Week 4 – System Calls**
-  - **Lecture Materials**
     - Monday
       - [Lecture](lec/10-19-malloc/29-fa26-l10.pdf)
       - Code: [malloc.c](lec/10-19-malloc/malloc.c)
@@ -122,7 +124,6 @@ better!
       - [Review Questions Answers](lec_rq_answers/20261023-rq-answers.txt)
 
 - **Week 3 – Pointers**
-  - **Lecture Materials**
     - Monday
       - [Lecture](lec/10-12-pointers/29-fa26-l7.pdf)
       - Code: [wheresmystuff.c](lec/10-12-pointers/wheresmystuff.c)
@@ -139,7 +140,6 @@ better!
       - [Review Questions Answers](lec_rq_answers/20261016-rq-answers.pdf)
 
 - **Week 2 – UTF-8 and Shell**
-  - **Lecture Materials**
     - Monday
       - [Lecture](lec/10-05-utf8analyzer/29-fa26-l4.pdf)
       - Code: [utf8analyzer.c](lec/10-05-utf8analyzer/utf8analyzer.c), [codepoint.c](lec/10-05-utf8analyzer/codepoint.c)
@@ -156,7 +156,6 @@ better!
 
 
 - **Week 1 – Binary, Printing, and Strings**
-  - **Lecture Materials**
     - Monday
       - [Lecture](lec/09-28-cstrings/29-fa26-l1.pdf)
       - Code: [print.c](lec/09-28-cstrings/print.c) [hello.c](lec/09-28-cstrings/hello.c), [out_of_bounds.c](lec/09-28-cstrings/out_of_bounds.c)
@@ -172,7 +171,6 @@ better!
       - Code: [is_multibyte.c](lec/10-02-utf8v2/is_multibyte.c)
 
 - **Week 0 – Welcome, Strings and Bitwise Representations**
-  - **Lecture Materials**
     - Friday
       - [Lecture](lec/09-25-welcome/29-fa26-l0.pdf)
       - Code: [bits.c](lec/09-25-welcome/bits.c), [hello.c](lec/09-25-welcome/hello.c)
