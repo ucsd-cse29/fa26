@@ -1,0 +1,4 @@
+1. When a hardware device finishes a task (e.g., the user touches the 
+   mouse) how does the OS learn that the action happened?
+
+    The device sends a hardware interrupt to the operating system.
