@@ -59,6 +59,7 @@ better!
       - [Review Questions Answers](lec_rq_answers/20261130-rq-answers.txt)
     - Wednesday
       - [Lecture](lec/12-02-os3/29-fa26-los3.pdf)
+      - [Review Question Answers](lec_rq_answers/20261203-rq-answers.pdf)
       - [Discussion](disc/week10/cse29-discussion-week-10.pdf)
 - **Week 9 – OS**
     - Monday
