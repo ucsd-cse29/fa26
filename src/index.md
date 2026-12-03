@@ -54,11 +54,12 @@ better!
 
 ## Schedule
 - **Week 10 – OS and Other Fun Things!**
-    - Wednesday
-      - [Lecture](lec/12-02-os3/29-fa26-los3.pdf)
     - Monday
       - [Lecture](lec/11-30-os2/29-fa26-los2.pdf)
       - [Review Questions Answers](lec_rq_answers/20261130-rq-answers.txt)
+    - Wednesday
+      - [Lecture](lec/12-02-os3/29-fa26-los3.pdf)
+      - [Discussion](disc/week10/cse29-discussion-week-10.pdf)
 - **Week 9 – OS**
     - Monday
       - [Lecture](lec/11-23-os/29-fa26-los.pdf)
